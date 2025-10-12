@@ -1,0 +1,15 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  offer: one
+  name: MyString
+  phone: MyString
+  party_size: 1
+  status: MyString
+
+two:
+  offer: two
+  name: MyString
+  phone: MyString
+  party_size: 1
+  status: MyString

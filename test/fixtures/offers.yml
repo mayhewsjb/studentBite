@@ -1,0 +1,21 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  restaurant: one
+  starts_at: 2025-10-12 22:45:18
+  ends_at: 2025-10-12 22:45:18
+  capacity: 1
+  menu_title: MyString
+  menu_description: MyText
+  status: MyString
+  price_cents: 1
+
+two:
+  restaurant: two
+  starts_at: 2025-10-12 22:45:18
+  ends_at: 2025-10-12 22:45:18
+  capacity: 1
+  menu_title: MyString
+  menu_description: MyText
+  status: MyString
+  price_cents: 1
